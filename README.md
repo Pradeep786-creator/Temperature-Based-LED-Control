@@ -51,7 +51,7 @@ The sensor readings and automatic LED control were successfully verified using t
 See `sketch.ino` in this repository.
 
 ## Wokwi Simulation
-[View Wokwi Project](PASTE_YOUR_WOKWI_LINK_HERE)
+[View Wokwi Project](https://wokwi.com/projects/482758853169921025)
 
 ## Author
 Pradeep Raj W.
